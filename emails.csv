@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 email_body,label
 "Congratulations! You've won a $1000 gift card. Click here to claim your prize: http://phishing.com",1
 "Hey, just checking in on our project. Let me know your availability for a meeting.",0
@@ -6,12 +5,9 @@ email_body,label
 "Reminder about our meeting tomorrow at 10 AM. See you there!",0
 "Your invoice from ABC Corp is attached. Please review the document for payment details.",0
 "Security Alert: Your account has been logged into from an unrecognized device. Click here to secure your account: http://phishingsite.com",1
-=======
-email_body,label
-"Congratulations! You've won a $1000 gift card. Click here to claim your prize: http://phishing.com",1
-"Hey, just checking in on our project. Let me know your availability for a meeting.",0
-"URGENT: Your account has been compromised. Please reset your password immediately: http://maliciouslink.com",1
-"Reminder about our meeting tomorrow at 10 AM. See you there!",0
-"Your invoice from ABC Corp is attached. Please review the document for payment details.",0
-"Security Alert: Your account has been logged into from an unrecognized device. Click here to secure your account: http://phishingsite.com",1
->>>>>>> 72fd10d36626e80342aa047757a65096980cb9a1
+"Dear customer, your bank account access has been limited due to suspicious activities. Click http://verify-bank-security.xyz to restore your access now.",1
+"Attached is the monthly progress report for our team. Please review before Friday's meeting.",0
+"URGENT WIRE TRANSFER REQUEST: Please initiate a transfer of $45,000 to vendor account immediately. Regards, CEO John",1
+"Thanks for sending over the project slides. Everything looks great!",0
+"Notice of Unclaimed Inheritance: You are listed as beneficiary for $2.5 Million USD. Contact agent at http://offshore-claim-dept.club to proceed.",1
+"Hi Team, please remember to update your weekly status reports by EOD.",0
